@@ -23,8 +23,15 @@ const MobileNav = () => {
             }`
           }
         >
-          <item.icon size={20} className={({ isActive }) => isActive ? 'drop-shadow-[0_0_8px_rgba(212,255,36,0.5)]' : ''} />
-          <span className="text-[10px] uppercase font-bold tracking-tighter">{item.label}</span>
+          {({ isActive }) => (
+            <>
+              <item.icon 
+                size={20} 
+                className={isActive ? 'drop-shadow-[0_0_8px_rgba(212,255,36,0.5)]' : ''} 
+              />
+              <span className="text-[10px] uppercase font-bold tracking-tighter">{item.label}</span>
+            </>
+          )}
         </NavLink>
       ))}
     </nav>
