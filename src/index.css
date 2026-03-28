@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-lime-gym: #d4ff00;
+  --color-bg-dark: #000000;
+  --color-bg-gray: #121212;
+  --font-outfit: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-outfit m-0;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 10px rgba(212, 255, 0, 0.5);
+  }
+}
